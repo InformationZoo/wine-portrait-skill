@@ -1,0 +1,8 @@
+{
+  "name": "wine-portrait-skill",
+  "version": "1.0.0",
+  "description": "AI-powered wine portrait image generator skill for Claude Code / Gemini CLI",
+  "license": "MIT",
+  "keywords": ["claude-code", "skill", "wine", "image-generation", "img2img", "gemini-cli"],
+  "files": ["SKILL.md", "README.md", "LICENSE", ".gitignore", "scripts/generate.cjs"]
+}
